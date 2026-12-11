@@ -1,4 +1,5 @@
 {
+  "exclude": ["node_modules", "dist", "cosmos-export", "debug"],
   "compilerOptions": {
     // Environment setup & latest features
     "lib": ["ESNext", "DOM"],

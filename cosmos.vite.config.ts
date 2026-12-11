@@ -12,5 +12,8 @@ export default defineConfig({
   build: {
     outDir: "cosmos-export",
     minify: false,
+    rollupOptions: {
+      external: [/^@resvg\/resvg-wasm(?:\/|$)/],
+    },
   },
 })

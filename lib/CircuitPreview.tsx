@@ -1,7 +1,6 @@
-// import { CircuitJsonPreview } from "@tscircuit/runframe/preview"
 import { useEffect, useState, type ReactElement } from "react"
 import { Circuit } from "@tscircuit/core"
-import { CircuitJsonPreview } from "@tscircuit/runframe"
+import { CircuitJsonPreview } from "@tscircuit/runframe/preview"
 
 export const CircuitPreview = (props: {
   circuitReactElement: ReactElement

@@ -26,7 +26,7 @@ export default defineConfig({
     },
     target: "es2020",
     rollupOptions: {
-      // external: ["react-dom", "fflate", "manifold-3d", "three", "three-stdlib"],
+      external: [/^@resvg\/resvg-wasm(?:\/|$)/],
       output: {
         globals: {
           // 'react-dom': 'ReactDOM',
